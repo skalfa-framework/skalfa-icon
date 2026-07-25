@@ -8,9 +8,11 @@ import { BrandsLinkedinIcon } from "./icons/BrandsLinkedin";
 import { BrandsNpmIcon } from "./icons/BrandsNpm";
 import { OutlineBookmarkIcon } from "./icons/OutlineBookmark";
 import { OutlineCartIcon } from "./icons/OutlineCart";
+import { OutlineLoveIcon } from "./icons/OutlineLove";
 import { OutlineMinusCircleIcon } from "./icons/OutlineMinusCircle";
 import { OutlinePlusCircleIcon } from "./icons/OutlinePlusCircle";
 import { OutlineStoreIcon } from "./icons/OutlineStore";
+import { OutlineTrophyIcon } from "./icons/OutlineTrophy";
 import { OutlineTruckIcon } from "./icons/OutlineTruck";
 import { OutlineWarehouseIcon } from "./icons/OutlineWarehouse";
 import { SolidArrowDownZAIcon } from "./icons/SolidArrowDownZA";
@@ -42,6 +44,7 @@ import { SolidChevronRightIcon } from "./icons/SolidChevronRight";
 import { SolidChevronUpIcon } from "./icons/SolidChevronUp";
 import { SolidClipboardCheckIcon } from "./icons/SolidClipboardCheck";
 import { SolidClipboardIcon } from "./icons/SolidClipboard";
+import { SolidClockIcon } from "./icons/SolidClock";
 import { SolidCogIcon } from "./icons/SolidCog";
 import { SolidCopyIcon } from "./icons/SolidCopy";
 import { SolidCrosshairsIcon } from "./icons/SolidCrosshairs";
@@ -68,14 +71,23 @@ import { SolidFileIcon } from "./icons/SolidFile";
 import { SolidHandHoldingIcon } from "./icons/SolidHandHolding";
 import { SolidHistoryIcon } from "./icons/SolidHistory";
 import { SolidHomeIcon } from "./icons/SolidHome";
+import { SolidHourglassIcon } from "./icons/SolidHourglass";
 import { SolidImageIcon } from "./icons/SolidImage";
 import { SolidImagesIcon } from "./icons/SolidImages";
 import { SolidImportIcon } from "./icons/SolidImport";
 import { SolidKeyIcon } from "./icons/SolidKey";
 import { SolidLineChartIcon } from "./icons/SolidLineChart";
 import { SolidLinkIcon } from "./icons/SolidLink";
+import { SolidListBulletIcon } from "./icons/SolidListBullet";
 import { SolidListCheckIcon } from "./icons/SolidListCheck";
+import { SolidListDashIcon } from "./icons/SolidListDash";
+import { SolidListNumberIcon } from "./icons/SolidListNumber";
+import { SolidListPlusIcon } from "./icons/SolidListPlus";
+import { SolidListIcon } from "./icons/SolidList";
+import { SolidLockIcon } from "./icons/SolidLock";
+import { SolidLoveIcon } from "./icons/SolidLove";
 import { SolidMagnifyingGlassIcon } from "./icons/SolidMagnifyingGlass";
+import { SolidMedalIcon } from "./icons/SolidMedal";
 import { SolidMinusIcon } from "./icons/SolidMinus";
 import { SolidMoneyIcon } from "./icons/SolidMoney";
 import { SolidMoneysIcon } from "./icons/SolidMoneys";
@@ -84,6 +96,7 @@ import { SolidPlusIcon } from "./icons/SolidPlus";
 import { SolidPowerOffIcon } from "./icons/SolidPowerOff";
 import { SolidQuestionCircleIcon } from "./icons/SolidQuestionCircle";
 import { SolidQuestionIcon } from "./icons/SolidQuestion";
+import { SolidRankIcon } from "./icons/SolidRank";
 import { SolidReceiptIcon } from "./icons/SolidReceipt";
 import { SolidRefreshIcon } from "./icons/SolidRefresh";
 import { SolidReportIcon } from "./icons/SolidReport";
@@ -91,6 +104,7 @@ import { SolidRotateIcon } from "./icons/SolidRotate";
 import { SolidSackDollarIcon } from "./icons/SolidSackDollar";
 import { SolidSaveIcon } from "./icons/SolidSave";
 import { SolidSearchIcon } from "./icons/SolidSearch";
+import { SolidShopLockIcon } from "./icons/SolidShopLock";
 import { SolidSidebarIcon } from "./icons/SolidSidebar";
 import { SolidSigninIcon } from "./icons/SolidSignin";
 import { SolidSlidersIcon } from "./icons/SolidSliders";
@@ -99,13 +113,25 @@ import { SolidSortDescIcon } from "./icons/SolidSortDesc";
 import { SolidSortIcon } from "./icons/SolidSort";
 import { SolidStarOfLifeIcon } from "./icons/SolidStarOfLife";
 import { SolidStarIcon } from "./icons/SolidStar";
+import { SolidStopwatchIcon } from "./icons/SolidStopwatch";
 import { SolidStoreIcon } from "./icons/SolidStore";
+import { SolidTextBIcon } from "./icons/SolidTextB";
+import { SolidTextCenterIcon } from "./icons/SolidTextCenter";
+import { SolidTextHIcon } from "./icons/SolidTextH";
+import { SolidTextItalicIcon } from "./icons/SolidTextItalic";
+import { SolidTextJustifyIcon } from "./icons/SolidTextJustify";
+import { SolidTextLeftIcon } from "./icons/SolidTextLeft";
+import { SolidTextRightIcon } from "./icons/SolidTextRight";
+import { SolidTextSlashIcon } from "./icons/SolidTextSlash";
+import { SolidTextUnderlineIcon } from "./icons/SolidTextUnderline";
 import { SolidTimesIcon } from "./icons/SolidTimes";
 import { SolidTrashIcon } from "./icons/SolidTrash";
+import { SolidTrophyIcon } from "./icons/SolidTrophy";
 import { SolidTruckIcon } from "./icons/SolidTruck";
 import { SolidUserCircleIcon } from "./icons/SolidUserCircle";
 import { SolidUserCogIcon } from "./icons/SolidUserCog";
 import { SolidUserEditIcon } from "./icons/SolidUserEdit";
+import { SolidUserLockIcon } from "./icons/SolidUserLock";
 import { SolidUserIcon } from "./icons/SolidUser";
 import { SolidUsersContainerIcon } from "./icons/SolidUsersContainer";
 import { SolidUsersIcon } from "./icons/SolidUsers";
@@ -120,9 +146,11 @@ export const iconRegistry = {
   "brands/npm": BrandsNpmIcon,
   "outline/bookmark": OutlineBookmarkIcon,
   "outline/cart": OutlineCartIcon,
+  "outline/love": OutlineLoveIcon,
   "outline/minus-circle": OutlineMinusCircleIcon,
   "outline/plus-circle": OutlinePlusCircleIcon,
   "outline/store": OutlineStoreIcon,
+  "outline/trophy": OutlineTrophyIcon,
   "outline/truck": OutlineTruckIcon,
   "outline/warehouse": OutlineWarehouseIcon,
   "solid/arrow-down-z-a": SolidArrowDownZAIcon,
@@ -154,6 +182,7 @@ export const iconRegistry = {
   "solid/chevron-up": SolidChevronUpIcon,
   "solid/clipboard-check": SolidClipboardCheckIcon,
   "solid/clipboard": SolidClipboardIcon,
+  "solid/clock": SolidClockIcon,
   "solid/cog": SolidCogIcon,
   "solid/copy": SolidCopyIcon,
   "solid/crosshairs": SolidCrosshairsIcon,
@@ -180,14 +209,23 @@ export const iconRegistry = {
   "solid/hand-holding": SolidHandHoldingIcon,
   "solid/history": SolidHistoryIcon,
   "solid/home": SolidHomeIcon,
+  "solid/hourglass": SolidHourglassIcon,
   "solid/image": SolidImageIcon,
   "solid/images": SolidImagesIcon,
   "solid/import": SolidImportIcon,
   "solid/key": SolidKeyIcon,
   "solid/line-chart": SolidLineChartIcon,
   "solid/link": SolidLinkIcon,
+  "solid/list-bullet": SolidListBulletIcon,
   "solid/list-check": SolidListCheckIcon,
+  "solid/list-dash": SolidListDashIcon,
+  "solid/list-number": SolidListNumberIcon,
+  "solid/list-plus": SolidListPlusIcon,
+  "solid/list": SolidListIcon,
+  "solid/lock": SolidLockIcon,
+  "solid/love": SolidLoveIcon,
   "solid/magnifying-glass": SolidMagnifyingGlassIcon,
+  "solid/medal": SolidMedalIcon,
   "solid/minus": SolidMinusIcon,
   "solid/money": SolidMoneyIcon,
   "solid/moneys": SolidMoneysIcon,
@@ -196,6 +234,7 @@ export const iconRegistry = {
   "solid/power-off": SolidPowerOffIcon,
   "solid/question-circle": SolidQuestionCircleIcon,
   "solid/question": SolidQuestionIcon,
+  "solid/rank": SolidRankIcon,
   "solid/receipt": SolidReceiptIcon,
   "solid/refresh": SolidRefreshIcon,
   "solid/report": SolidReportIcon,
@@ -203,6 +242,7 @@ export const iconRegistry = {
   "solid/sack-dollar": SolidSackDollarIcon,
   "solid/save": SolidSaveIcon,
   "solid/search": SolidSearchIcon,
+  "solid/shop-lock": SolidShopLockIcon,
   "solid/sidebar": SolidSidebarIcon,
   "solid/signin": SolidSigninIcon,
   "solid/sliders": SolidSlidersIcon,
@@ -211,13 +251,25 @@ export const iconRegistry = {
   "solid/sort": SolidSortIcon,
   "solid/star-of-life": SolidStarOfLifeIcon,
   "solid/star": SolidStarIcon,
+  "solid/stopwatch": SolidStopwatchIcon,
   "solid/store": SolidStoreIcon,
+  "solid/text-b": SolidTextBIcon,
+  "solid/text-center": SolidTextCenterIcon,
+  "solid/text-h": SolidTextHIcon,
+  "solid/text-italic": SolidTextItalicIcon,
+  "solid/text-justify": SolidTextJustifyIcon,
+  "solid/text-left": SolidTextLeftIcon,
+  "solid/text-right": SolidTextRightIcon,
+  "solid/text-slash": SolidTextSlashIcon,
+  "solid/text-underline": SolidTextUnderlineIcon,
   "solid/times": SolidTimesIcon,
   "solid/trash": SolidTrashIcon,
+  "solid/trophy": SolidTrophyIcon,
   "solid/truck": SolidTruckIcon,
   "solid/user-circle": SolidUserCircleIcon,
   "solid/user-cog": SolidUserCogIcon,
   "solid/user-edit": SolidUserEditIcon,
+  "solid/user-lock": SolidUserLockIcon,
   "solid/user": SolidUserIcon,
   "solid/users-container": SolidUsersContainerIcon,
   "solid/users": SolidUsersIcon,
