@@ -1,18 +1,18 @@
 {
   "name": "@skalfa/skalfa-icon",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Custom SVG icon components for the Skalfa ecosystem. Upload SVG files and generate type-safe React icon components.",
   "keywords": ["skalfa", "skalfa-icon", "svg", "icon", "react"],
   "license": "MIT",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "skalfa-icon": "./scripts/generate.ts"
+    "skalfa-icon": "./scripts/generate.js"
   },
-  "files": ["dist", "src", "icons", "tsconfig.json", "tsconfig.build.json"],
+  "files": ["dist", "src", "icons", "scripts", "tsconfig.json", "tsconfig.build.json"],
   "scripts": {
-    "generate": "bun run scripts/generate.ts",
-    "build": "bun run generate && tsc -p tsconfig.build.json",
+    "generate": "node scripts/generate.js",
+    "build": "node scripts/generate.js && tsc -p tsconfig.build.json",
     "build:only": "tsc -p tsconfig.build.json"
   },
   "peerDependencies": {
