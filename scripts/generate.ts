@@ -47,13 +47,77 @@ function toCamelCase(str: string): string {
 }
 
 /**
+ * Normalize SVG viewBox to square (1:1 aspect ratio) while keeping glyphs centered.
+ * Handles existing viewBox attributes and SVGs with only width/height.
+ */
+function normalizeSvgViewBox(svg: string): string {
+  const viewBoxRegex = /\bviewBox=["']\s*([-\d.]+)[,\s]+([-\d.]+)[,\s]+([-\d.]+)[,\s]+([-\d.]+)\s*["']/i;
+  const viewBoxMatch = svg.match(viewBoxRegex);
+
+  if (viewBoxMatch) {
+    let minX = parseFloat(viewBoxMatch[1]);
+    let minY = parseFloat(viewBoxMatch[2]);
+    let width = parseFloat(viewBoxMatch[3]);
+    let height = parseFloat(viewBoxMatch[4]);
+
+    if (!isNaN(minX) && !isNaN(minY) && !isNaN(width) && !isNaN(height) && width > 0 && height > 0) {
+      if (width !== height) {
+        const maxDim = Math.max(width, height);
+        if (width < height) {
+          const diff = (height - width) / 2;
+          minX = minX - diff;
+          width = maxDim;
+        } else {
+          const diff = (width - height) / 2;
+          minY = minY - diff;
+          height = maxDim;
+        }
+        const roundNum = (n: number) => Number(n.toFixed(4));
+        const newViewBox = `viewBox="${roundNum(minX)} ${roundNum(minY)} ${roundNum(width)} ${roundNum(height)}"`;
+        svg = svg.replace(viewBoxMatch[0], newViewBox);
+      }
+    }
+  } else {
+    // If no viewBox, derive from width & height if available
+    const widthMatch = svg.match(/(?:<svg[^>]*?)\s+width=["']([-\d.]+)px?["']/i);
+    const heightMatch = svg.match(/(?:<svg[^>]*?)\s+height=["']([-\d.]+)px?["']/i);
+
+    if (widthMatch && heightMatch) {
+      let width = parseFloat(widthMatch[1]);
+      let height = parseFloat(heightMatch[1]);
+      if (!isNaN(width) && !isNaN(height) && width > 0 && height > 0) {
+        let minX = 0;
+        let minY = 0;
+        const maxDim = Math.max(width, height);
+        if (width < height) {
+          minX = -(height - width) / 2;
+          width = maxDim;
+        } else if (height < width) {
+          minY = -(width - height) / 2;
+          height = maxDim;
+        }
+        const roundNum = (n: number) => Number(n.toFixed(4));
+        const newViewBoxAttr = ` viewBox="${roundNum(minX)} ${roundNum(minY)} ${roundNum(width)} ${roundNum(height)}"`;
+        svg = svg.replace(/<svg\b/i, `<svg${newViewBoxAttr}`);
+      }
+    }
+  }
+
+  return svg;
+}
+
+/**
  * Process SVG content:
+ * - Normalize viewBox to 1:1 square canvas (centering narrow or wide icons)
  * - Replace hardcoded fill/stroke values with "currentColor"
  * - Replace hardcoded width/height with "1em"
  * - Convert SVG attributes to JSX (e.g. stroke-width → strokeWidth)
  */
 function processSvg(raw: string): string {
   let svg = raw.trim();
+
+  // Normalize viewBox to 1:1 square aspect ratio
+  svg = normalizeSvgViewBox(svg);
 
   // If there is no fill="none" and no fill="..." attribute in the SVG, add fill="currentColor" to the root <svg>
   if (!svg.includes('fill="none"') && !svg.includes('fill=')) {
