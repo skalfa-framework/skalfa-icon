@@ -11,6 +11,8 @@ import { OutlineCartIcon } from "./icons/OutlineCart";
 import { OutlineLoveIcon } from "./icons/OutlineLove";
 import { OutlineMinusCircleIcon } from "./icons/OutlineMinusCircle";
 import { OutlinePlusCircleIcon } from "./icons/OutlinePlusCircle";
+import { OutlineSidebarCloseIcon } from "./icons/OutlineSidebarClose";
+import { OutlineSidebarOpenIcon } from "./icons/OutlineSidebarOpen";
 import { OutlineStoreIcon } from "./icons/OutlineStore";
 import { OutlineTrophyIcon } from "./icons/OutlineTrophy";
 import { OutlineTruckIcon } from "./icons/OutlineTruck";
@@ -149,6 +151,8 @@ export const iconRegistry = {
   "outline/love": OutlineLoveIcon,
   "outline/minus-circle": OutlineMinusCircleIcon,
   "outline/plus-circle": OutlinePlusCircleIcon,
+  "outline/sidebar-close": OutlineSidebarCloseIcon,
+  "outline/sidebar-open": OutlineSidebarOpenIcon,
   "outline/store": OutlineStoreIcon,
   "outline/trophy": OutlineTrophyIcon,
   "outline/truck": OutlineTruckIcon,

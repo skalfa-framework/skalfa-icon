@@ -9,6 +9,8 @@ export { OutlineCartIcon } from "./OutlineCart";
 export { OutlineLoveIcon } from "./OutlineLove";
 export { OutlineMinusCircleIcon } from "./OutlineMinusCircle";
 export { OutlinePlusCircleIcon } from "./OutlinePlusCircle";
+export { OutlineSidebarCloseIcon } from "./OutlineSidebarClose";
+export { OutlineSidebarOpenIcon } from "./OutlineSidebarOpen";
 export { OutlineStoreIcon } from "./OutlineStore";
 export { OutlineTrophyIcon } from "./OutlineTrophy";
 export { OutlineTruckIcon } from "./OutlineTruck";
